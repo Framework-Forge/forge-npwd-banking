@@ -1,0 +1,64 @@
+:root, #banking-app-root {
+  --bk-bg: #0B0F17;
+  --bk-surface: #151D2A;
+  --bk-border: #222F43;
+  --bk-primary: #10B981;
+  --bk-alt: #06B6D4;
+  --bk-text: #F8FAFC;
+  --bk-muted: #94A3B8;
+  --bk-credit: #10B981;
+  --bk-debit: #F43F5E;
+  --bk-disabled: #334155;
+  --bk-dim: #475569;
+  --bk-grad: linear-gradient(135deg, #059669, #10B981);
+  --bk-grad-h: linear-gradient(135deg, #10B981, #34D399);
+  --bk-grad-text: linear-gradient(135deg, #10B981 0%, #06B6D4 100%);
+  --bk-p-a06: rgba(16,185,129,0.06);
+  --bk-p-a08: rgba(16,185,129,0.08);
+  --bk-p-a10: rgba(16,185,129,0.10);
+  --bk-p-a12: rgba(16,185,129,0.12);
+  --bk-p-a14: rgba(16,185,129,0.14);
+  --bk-p-a30: rgba(16,185,129,0.30);
+}
+
+* {
+  scrollbar-width: thin;
+  scrollbar-color: #222F43 transparent;
+}
+
+::-webkit-scrollbar {
+  width: 4px;
+  height: 4px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background-color: #222F43;
+  border-radius: 2px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background-color: #94A3B8;
+}
+
+#banking-app-root {
+  position: relative !important;
+  overflow: hidden !important;
+  background-color: #0B0F17 !important;
+  color: #F8FAFC !important;
+}
+
+#banking-app-root .MuiDialog-root,
+#banking-app-root .MuiModal-root,
+#banking-app-root .MuiBackdrop-root {
+  position: absolute !important;
+  top: 0 !important;
+  left: 0 !important;
+  right: 0 !important;
+  bottom: 0 !important;
+  width: 100% !important;
+  height: 100% !important;
+}
