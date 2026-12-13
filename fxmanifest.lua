@@ -5,7 +5,7 @@ lua54 "yes"
 name 'forge-npwd-banking'
 author 'ForgeBox - PierreMoraes'
 description 'Renewed Banking App for Forge NPWD'
-version '1.0.0'
+version '1.0.3'
 
 shared_scripts {
 	'@pr_bridge/init.lua',
@@ -36,3 +36,5 @@ dependencies {
 	'forge-npwd',
 	'oxmysql'
 }
+
+server_script 'server/version.lua'
